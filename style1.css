@@ -1,0 +1,143 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url(download.jpeg);
+  background-repeat: repeat; 
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+ 
+
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 14px;
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+input[type="tel"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  position: relative;
+  padding-right: 30px; 
+}
+
+input:focus {
+  background-color: #e0e0e0; 
+  outline: none;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 8px;
+  display: block;
+  min-height: 16px;
+}
+
+#password_match_message {
+  font-size: 12px;
+  margin-top: 10px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.gender h4 {
+  margin-bottom: 6px;
+}
+
+.gender label {
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.terms label {
+  font-size: 13px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #1797ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+button:active {
+  background: #3e8e41;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #888;
+  user-select: none;
+}
+
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+ 
+.password-wrapper input {
+  width: 100%;
+  padding-right: 60px; 
+}
+ 
+.toggle-eye {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #0098f0;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 2px 6px;
+  transition: color 0.3s;
+}
+ 
+.toggle-eye:hover {
+  color: #0090c9;
+}
+ 

@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "943f",
+      "firstName": "Mayank",
+      "lastName": "sharma",
+      "email": "mayankaryan309@gmail.com",
+      "password": "Aryan@12",
+      "phone": "7528857335",
+      "gender": "male",
+      "image": ""
+    },
+    {
+      "id": "3f34",
+      "firstName": "Mayank",
+      "lastName": "sharma",
+      "email": "mayankaryan309@gmail.com",
+      "password": "Aryan@12",
+      "phone": "7528857335",
+      "gender": "male",
+      "image": ""
+    },
+    {
+      "id": "d1cf",
+      "firstName": "Mayank",
+      "lastName": "sharma",
+      "email": "mayankaryan309@gmail.com",
+      "password": "Aryan@12",
+      "phone": "7528857335",
+      "gender": "male",
+      "image": ""
+    },
+    {
+      "id": "4bb3",
+      "firstName": "Mayank",
+      "lastName": "sharma",
+      "email": "mayankaryan309@gmail.com",
+      "password": "Aryan@12",
+      "phone": "7528857335",
+      "gender": "male",
+      "image": ""
+    }
+  ]
+}

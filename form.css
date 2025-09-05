@@ -1,0 +1,448 @@
+
+body {
+  background: #f9fafb;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+}
+
+/* Header */
+.main-header {
+  background: linear-gradient(90deg, #85abfc, #1d4ed8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  color: #fff;
+}
+
+.navLinks {
+  margin-left: -323px; 
+}
+
+.logo img {
+  height: 55px;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 8px 14px;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+.dropbtn:hover {
+  background: #1d4ed8;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #fff;
+  min-width: 160px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: block;
+  transition: 0.2s;
+}
+
+.dropdown-content a:hover {
+  background: #f1f5f9;
+  color: #2563eb;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Layout */
+.main-flex {
+  display: flex;
+  min-height: 80vh;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #1e293b;
+  width: 220px;
+  padding: 20px;
+  color: #fff;
+}
+
+.sidebar h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  border-bottom: 1px solid #475569;
+  padding-bottom: 5px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: 0.2s;
+  font-size: 15px;
+}
+
+.sidebar a:hover {
+  color: #f97316;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+/* MINIMAL FORM STYLING */
+form {
+  flex: 1;
+  max-width: 520px;
+  margin: 20px auto;
+  padding: 32px;
+}
+
+/* Form heading */
+form h2 {
+  margin: 0 0 24px 0;
+  color: #111827;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin: 0 0 6px 0;
+  font-weight: 500;
+  color: #374151;
+  font-size: 14px;
+}
+
+/* Inputs and selects */
+form input,
+form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+form input::placeholder {
+  color: #9ca3af;
+}
+
+/* Row for form fields */
+.form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.form-row .form-group {
+  margin-bottom: 0;
+}
+
+/* Upload section */
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 0 24px 0;
+  padding: 20px;
+}
+
+#imagePreview {
+  width: 80px;
+  height: 80px;
+  border: 2px solid #e5e7eb;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #9ca3af;
+  margin-bottom: 12px;
+  cursor: pointer;
+  background: #ffffff;
+  transition: all 0.2s;
+  overflow: hidden;
+}
+
+#imagePreview:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+#imagePreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+#uploadImage {
+  display: none;
+}
+
+/* Upload button */
+.upload-btn {
+  padding: 8px 16px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.upload-btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+/* Select dropdown styling */
+form select {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6,9 12,15 18,9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px;
+  padding-right: 36px;
+  appearance: none;
+}
+
+/* Buttons */
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.form-buttons button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.form-buttons button[type="reset"] {
+  background: #ffffff;
+  color: #374151;
+  border-color: #d1d5db;
+}
+
+.form-buttons button[type="reset"]:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.form-buttons button[type="submit"] {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.form-buttons button[type="submit"]:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.form-buttons button[type="submit"]:focus {
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+
+
+}
+
+
+#imagePreview {
+  width: 120px;
+  height: 120px;
+  background: #f1f5f9;
+  border: 2px dashed #ccc;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  cursor: pointer;
+  border-radius: 6px;
+  position: relative; /* important for absolute button */
+  overflow: hidden;
+}
+
+#imagePreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 2px;
+  right: 6px;
+  font-size: 20px;
+  color: red;
+  background: #fff;
+  border-radius: 50%;
+  padding: 2px 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Input validation */
+form input:invalid:not(:placeholder-shown):not(:focus) {
+  border-color: #ef4444;
+}
+
+form input:valid:not(:placeholder-shown) {
+  border-color: #10b981;
+}
+
+/* Sidebar Dropdown Button */
+.sidebar .dropdown-btn {
+  background: none;
+  border: none;
+  color: #cbd5e1;
+  font-size: 15px;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  padding: 8px 0;
+  transition: color 0.2s;
+}
+
+.sidebar .dropdown-btn:hover {
+  color: #f97316; 
+}
+
+.sidebar .dropdown-list {
+  list-style: none;
+  padding-left: 10px;
+  margin-top: 5px;
+}
+
+.sidebar .dropdown-list li {
+  margin-bottom: 10px;
+}
+
+.sidebar .dropdown-list a {
+  font-size: 14px;
+  color: #9ca3af;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.sidebar .dropdown-list a:hover {
+  color: #facc15; 
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(90deg, #85abfc, #1d4ed8);
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-section h3 {
+  margin-bottom: 10px;
+}
+
+.footer-section p,
+.footer-section ul {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 13px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+}
